@@ -361,7 +361,7 @@ PAGES = {
 if "employee_id" not in st.session_state:
     login_screen()
 else:
-    st.sidebar.title("🥐 Bakery Manager")
+    st.sidebar.title("🍰 Bakery Manager")
     st.sidebar.write(f"Logged in as employee **{st.session_state['employee_id']}**")
     choice = st.sidebar.radio("Go to", list(PAGES))
     if st.sidebar.button("Log out"):
