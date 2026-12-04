@@ -122,7 +122,7 @@ def place_order(employee_id, customer_id, payment_method, payment_status, cart):
 # Login
 # ----------------------------------------------------------------------------
 def login_screen():
-    st.title("🥐 Bakery Manager")
+    st.title("🍰 Bakery Manager")
     st.subheader("Employee login")
     with st.form("login"):
         emp_id = st.text_input("Employee ID")
