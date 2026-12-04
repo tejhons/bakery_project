@@ -18,7 +18,7 @@ DB_CONFIG = {
 LOW_STOCK_THRESHOLD = 10
 TIERS = {"Bronze": 400, "Silver": 401, "Gold": 402}
 
-st.set_page_config(page_title="Bakery Manager", page_icon="🥐", layout="wide")
+st.set_page_config(page_title="Bakery Manager", page_icon="🍰", layout="wide")
 
 
 # ----------------------------------------------------------------------------
